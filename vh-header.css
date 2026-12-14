@@ -11,3 +11,7 @@
 .vh-shared-header .vh-shared-back{grid-column:1;grid-row:1}.vh-shared-header h1{grid-column:2;grid-row:1}.vh-shared-header .vh-shared-logo{grid-column:3;grid-row:1}
 
 @media (max-width:600px){.vh-shared-header{grid-template-columns:minmax(0,1fr) minmax(0,3fr) minmax(0,1fr)}}
+
+/* Equal, bounded side columns on every screen. */
+.vh-shared-header{--vh-side:min(var(--vh-header-logo-size),19vw);grid-template-columns:var(--vh-side) minmax(0,1fr) var(--vh-side);min-width:0;max-width:100%}
+.vh-shared-header .vh-shared-back,.vh-shared-header .vh-shared-logo{width:100%;height:var(--vh-side);min-width:0;max-width:100%;overflow:hidden}
