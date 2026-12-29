@@ -15,3 +15,16 @@
 /* Equal, bounded side columns on every screen. */
 .vh-shared-header{--vh-side:min(var(--vh-header-logo-size),19vw);grid-template-columns:var(--vh-side) minmax(0,1fr) var(--vh-side);min-width:0;max-width:100%}
 .vh-shared-header .vh-shared-back,.vh-shared-header .vh-shared-logo{width:100%;height:var(--vh-side);min-width:0;max-width:100%;overflow:hidden}
+
+/* Fælles diskret fremskridtsring til både portal og underapps. */
+.vh-shared-header .vh-shared-logo{position:relative}
+.vh-logo-holdable,.vh-logo-holdable *{touch-action:none!important;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-tap-highlight-color:transparent}
+.vh-logo-holdable:active{transform:none!important;filter:none!important;box-shadow:none!important}
+.vh-shared-header .vh-shared-logo:active{background:white!important}
+.vh-logo-holdable>img{pointer-events:none;transform:none!important;filter:none!important}
+.vh-logo-holdable>.vh-logo-hold-ring{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;overflow:visible;pointer-events:none!important;display:none!important}
+.vh-logo-holdable>.vh-logo-hold-ring path{fill:none;stroke:#21834e;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100 100;stroke-dashoffset:100}
+.vh-logo-holdable.vh-logo-holding>.vh-logo-hold-ring{display:block!important}
+.vh-logo-holdable.vh-logo-holding>.vh-logo-hold-ring path{animation:vhLogoHoldRing var(--vh-logo-hold-duration,5s) linear both}
+@keyframes vhLogoHoldRing{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.vh-logo-holdable.vh-logo-holding>.vh-logo-hold-ring path{animation-timing-function:steps(5,end)}}
