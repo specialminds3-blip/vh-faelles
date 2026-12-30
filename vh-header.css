@@ -25,6 +25,6 @@
 .vh-logo-holdable>.vh-logo-hold-ring{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;overflow:visible;pointer-events:none!important;display:none!important}
 .vh-logo-holdable>.vh-logo-hold-ring path{fill:none;stroke:#21834e;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100 100;stroke-dashoffset:100}
 .vh-logo-holdable.vh-logo-holding>.vh-logo-hold-ring{display:block!important}
-.vh-logo-holdable.vh-logo-holding>.vh-logo-hold-ring path{animation:vhLogoHoldRing var(--vh-logo-hold-duration,5s) linear both}
+.vh-logo-holdable.vh-logo-holding>.vh-logo-hold-ring path{animation:vhLogoHoldRing var(--vh-logo-hold-duration,3s) linear both}
 @keyframes vhLogoHoldRing{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){.vh-logo-holdable.vh-logo-holding>.vh-logo-hold-ring path{animation-timing-function:steps(5,end)}}

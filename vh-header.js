@@ -2,7 +2,7 @@
   'use strict';
 
   // Fælles logoadgang. Skift kun denne værdi, hvis holdetiden skal ændres.
-  const HOLD_MS=5000, MOVE_MARGIN=24;
+  const HOLD_MS=3000, MOVE_MARGIN=24;
   const bindings=new WeakMap();
   let gesture=null, timer=null, suppressClick=false;
   const SVG_NS='http://www.w3.org/2000/svg';
